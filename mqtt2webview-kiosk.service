@@ -1,0 +1,15 @@
+[Unit]
+Description=MQTT URL Loader for WebView Kiosk
+After=default.target
+
+[Service]
+Type=simple
+ExecStartPre=/bin/sleep 5
+ExecStart=/home/%u/mqtt2webview-kiosk/mqtt2webview-kiosk.py
+Restart=always
+RestartSec=5
+Environment=DISPLAY=:0
+Environment=XDG_RUNTIME_DIR=/run/user/%U
+
+[Install]
+WantedBy=default.target
