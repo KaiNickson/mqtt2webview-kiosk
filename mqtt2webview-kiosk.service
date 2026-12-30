@@ -4,7 +4,6 @@ After=default.target
 
 [Service]
 Type=simple
-ExecStartPre=/bin/sleep 5
 ExecStart=/home/%u/mqtt2webview-kiosk/mqtt2webview-kiosk.py
 Restart=always
 RestartSec=5
